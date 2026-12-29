@@ -1,0 +1,9 @@
+@font-face {
+  font-family: 'Gemini';
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url('https://cdn.jsdelivr.net/gh/fonts-archive/Gemini/Gemini-Regular.woff2') format('woff2'),
+        url('https://cdn.jsdelivr.net/gh/fonts-archive/Gemini/Gemini-Regular.woff') format('woff'),
+        url('https://cdn.jsdelivr.net/gh/fonts-archive/Gemini/Gemini-Regular.otf') format('opentype');
+}
